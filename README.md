@@ -1,3 +1,3 @@
 # commclassroomOP
 
-Kunal Kushwaha learing github amazing..
+nikhil is amazing and he is learning the git and gi hub properly by doing proper coding 
